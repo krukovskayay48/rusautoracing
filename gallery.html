@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Автогонки России | Фотогалерея</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="race-logo" aria-hidden="true"></span>
+                <span class="brand-name">Автогонки России</span>
+            </a>
+            <nav aria-label="Основная навигация">
+                <a href="index.html">Главная</a>
+                <a href="history.html">История</a>
+                <a href="drivers.html">Гонщики</a>
+                <a href="tracks.html">Трассы</a>
+                <a href="events.html">События</a>
+                <a href="gallery.html" aria-current="page">Фотогалерея</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container gallery">
+        <h1>Фотогалерея</h1>
+        <p class="intro">Видео заезда и кадры из моей реконструкции.</p>
+
+        <section id="video" aria-labelledby="video-title">
+            <h2 id="video-title">Заезд на Бикерниеки</h2>
+            <video controls playsinline preload="metadata" poster="media/car.jpg" aria-label="Видео заезда на трассе Бикерниеки">
+                <source src="media/Bikernieki.mp4" type="video/mp4">
+                <a href="media/Bikernieki.mp4">Открыть видео MP4</a>
+            </video>
+        </section>
+
+        <section class="stills" aria-labelledby="stills-title">
+            <h2 id="stills-title">Кадры из видео</h2>
+            <div class="stills-grid">
+                <figure>
+                    <a href="media/car.jpg"><img src="media/car.jpg" alt="Вид спереди на болид с номером 68"></a>
+                    <figcaption>«Эстония-21М» № 68</figcaption>
+                </figure>
+                <figure>
+                    <a href="media/cockpit.jpg"><img src="media/cockpit.jpg" alt="Трасса с места водителя болида"></a>
+                    <figcaption>Вид из кабины</figcaption>
+                </figure>
+                <figure>
+                    <a href="media/turn.jpg"><img src="media/turn.jpg" alt="Болид проходит поворот"></a>
+                    <figcaption>Разворот</figcaption>
+                </figure>
+                <figure>
+                    <a href="media/track.jpg"><img src="media/track.jpg" alt="Болид на прямом участке между ограждениями"></a>
+                    <figcaption>Прямая трассы</figcaption>
+                </figure>
+                <figure>
+                    <a href="media/rear.jpg"><img src="media/rear.jpg" alt="Болид сзади перед началом заезда"></a>
+                    <figcaption>Перед стартом</figcaption>
+                </figure>
+                <figure>
+                    <a href="media/curve.jpg"><img src="media/curve.jpg" alt="Вид на поворот из кабины"></a>
+                    <figcaption>Подход к повороту</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="stills" aria-labelledby="audio-title">
+            <h2 id="audio-title">Звук гоночного двигателя</h2>
+            <p>Синтезированный звук разгона и проезда болида.</p>
+            <audio controls preload="metadata" aria-labelledby="audio-title">
+                <source src="media/engine.mp3" type="audio/mpeg">
+                <a href="media/engine.mp3">Открыть аудиофайл</a>
+            </audio>
+        </section>
+
+        <section class="stills" aria-labelledby="archive-title">
+            <h2 id="archive-title">Автогонки разных эпох</h2>
+            <div class="stills-grid">
+                <figure>
+                    <a href="media/early.jpg"><img src="media/early.jpg" alt="Два старинных гоночных автомобиля на дороге"></a>
+                    <figcaption>Первые автогонки · воссозданная сцена</figcaption>
+                </figure>
+                <figure>
+                    <a href="media/soviet.jpg"><img src="media/soviet.jpg" alt="Два советских гоночных автомобиля в повороте"></a>
+                    <figcaption>Советские кольцевые гонки · воссозданная сцена</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container footer-inner">
+            <a class="brand" href="index.html">
+                <span class="race-logo" aria-hidden="true"></span>
+                <span class="brand-name">Автогонки России</span>
+            </a>
+            <p class="site-credit">Автор проекта — Круковская Евгения Константиновна<br>Группа 26-ИСТ-2</p>
+        </div>
+    </footer>
+
+    <dialog id="photo-dialog" aria-label="Просмотр фотографии">
+        <form method="dialog">
+            <button type="submit">Закрыть</button>
+        </form>
+        <figure>
+            <img id="large-photo" alt="">
+            <figcaption id="photo-caption"></figcaption>
+        </figure>
+    </dialog>
+    <script src="js/gallery.js"></script>
+</body>
+</html>

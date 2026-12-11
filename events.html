@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Автогонки России | События</title>
+    <link rel="stylesheet" href="js/leaflet/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="race-logo" aria-hidden="true"></span>
+                <span class="brand-name">Автогонки России</span>
+            </a>
+            <nav aria-label="Основная навигация">
+                <a href="index.html">Главная</a>
+                <a href="history.html">История</a>
+                <a href="drivers.html">Гонщики</a>
+                <a href="tracks.html">Трассы</a>
+                <a href="events.html" aria-current="page">События</a>
+                <a href="gallery.html">Фотогалерея</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container gallery">
+        <h1>События</h1>
+        <p class="intro">Кольцевые гонки СССР, результаты Кубка Дружбы и реконструкция заезда на Бикерниеки.</p>
+
+        <article class="page-section story">
+            <div>
+                <h2>Бикерниеки</h2>
+                <p>В моей реконструкции показан болид «Эстония-21М» № 68. Его можно рассмотреть на старте и в движении, снаружи и из кабины.</p>
+                <h2>Как проходит заезд</h2>
+                <p>В анимации сначала показан автомобиль на трассе. Затем камера перемещается в кабину, а в конце показывает прохождение поворота и разворот со стороны.</p>
+                <a class="outline" href="gallery.html#video">Смотреть заезд</a>
+            </div>
+            <figure>
+                <img src="media/turn.jpg" alt="Болид на повороте реконструированной трассы Бикерниеки">
+                <figcaption>Кадр из анимации заезда</figcaption>
+            </figure>
+        </article>
+        <section class="page-section" id="results">
+            <h2>Этапы Кубка Дружбы</h2>
+            <p>Пилоты из разных стран встречались на кольцевых трассах. В СССР турнир принимали, среди прочих, «Чайка» и Бикерниеки. Ниже несколько этапов и их победители.</p>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th scope="col">Дата</th><th scope="col">Трасса</th><th scope="col">Победитель</th></tr></thead>
+                    <tbody>
+                        <tr><td>6 июня 1982</td><td><a href="tracks.html#chaika">Чайка</a></td><td>Улли Мелькус</td></tr>
+                        <tr><td>3 июня 1984</td><td><a href="tracks.html#bikernieki">Бикерниеки</a></td><td>Улли Мелькус</td></tr>
+                        <tr><td>19 мая 1985</td><td>Бикерниеки</td><td>Тоомас Напа</td></tr>
+                        <tr><td>27 июля 1986</td><td>Бикерниеки</td><td>Тоомас Напа</td></tr>
+                        <tr><td>10 июля 1988</td><td>Бикерниеки</td><td>Виктор Козанков</td></tr>
+                        <tr><td>23 июня 1989</td><td>Бикерниеки</td><td>Виктор Козанков</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="source">Источники: <a href="https://ru.ruwiki.ru/wiki/Кубок_Дружбы_социалистических_стран_(кольцевые_автогонки)">результаты этапов Кубка Дружбы</a>, <a href="https://www.zr.ru/content/articles/16926-portret_viktor_kozankov/">«За рулём», профиль Виктора Козанкова</a>.</p>
+        </section>
+
+        <section class="page-section">
+            <h2>Что посмотреть в заезде</h2>
+            <ol>
+                <li>Осмотр болида «Эстония-21М» под номером 68.</li>
+                <li>Движение по трассе с видом из кабины.</li>
+                <li>Разворот автомобиля и вид с внешней камеры.</li>
+            </ol>
+        </section>
+
+        <section class="page-section">
+            <h2>Прямой участок трассы</h2>
+            <p>Кадр можно приближать кнопками «+» и «−» и перемещать мышью или пальцем.</p>
+            <div id="track-view" aria-label="Интерактивный просмотр кадра трассы" hidden></div>
+        </section>
+
+        <section class="page-section">
+            <h2>Отзыв о проекте</h2>
+            <p>Отзыв сохраняется как черновик в этом браузере.</p>
+            <form id="feedback">
+                <label for="visitor">Имя</label>
+                <input id="visitor" name="visitor" type="text" required maxlength="80">
+
+                <label for="topic">Тема отзыва</label>
+                <select id="topic" name="topic" required>
+                    <option value="">Выбери тему</option>
+                    <option value="site">Сайт</option>
+                    <option value="video">Видео</option>
+                    <option value="history">История автогонок</option>
+                </select>
+
+                <label for="message">Комментарий</label>
+                <textarea id="message" name="message" rows="4" required maxlength="1000"></textarea>
+
+                <button class="button" type="submit">Сохранить черновик</button>
+                <p id="feedback-status" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="container footer-inner">
+            <a class="brand" href="index.html">
+                <span class="race-logo" aria-hidden="true"></span>
+                <span class="brand-name">Автогонки России</span>
+            </a>
+            <p class="site-credit">Автор проекта — Круковская Евгения Константиновна<br>Группа 26-ИСТ-2</p>
+        </div>
+    </footer>
+    <script src="js/leaflet/leaflet.min.js"></script>
+    <script src="js/events.js"></script>
+</body>
+</html>
